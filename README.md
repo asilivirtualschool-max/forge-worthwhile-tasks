@@ -46,7 +46,7 @@ Change that one line if enquiries should go somewhere else. It drives the mailto
 
 ## How the site handles data
 
-Nothing is collected. No account, no server, no analytics, no cookies, and no form posted anywhere. The booking form composes an enquiry and opens it in the visitor's own email client, with a copy-to-clipboard fallback. The course stores progress and portfolio text in the learner's own browser via `localStorage`, which never reaches the school or Forge.
+Nothing is collected. No account, no server, no analytics, no cookies, and no form posted anywhere. The booking form composes an enquiry and opens it in the visitor's own email client, with a copy-to-clipboard fallback. The course stores progress and portfolio text in the learner's own browser via `localStorage`, which never reaches the school or Sanaa.
 
 This is deliberate rather than a limitation: the course's final module argues that the lowest-collection architecture is the right default, and the site is built the way the course says to build things. The one consequence worth naming is that the course certificate is self-declared and is **not verified training evidence** — see the dossier.
 
@@ -56,7 +56,7 @@ Keyboard reachable throughout, WCAG 2.1 AA contrast in light and dark themes, re
 
 ## Attribution
 
-The course teaches the **Transforming Tasks** strategies and techniques, developed and published by the **South Australian Department for Education** within its Teaching for Effective Learning (TfEL) framework. Forge is not affiliated with, endorsed by, or acting on behalf of the Department. The framework is theirs; the examples, module structure, assessment design and AI application are ours.
+The course teaches the **Transforming Tasks** strategies and techniques, developed and published by the **South Australian Department for Education** within its Teaching for Effective Learning (TfEL) framework. Sanaa is not affiliated with, endorsed by, or acting on behalf of the Department. The framework is theirs; the examples, module structure, assessment design and AI application are ours.
 
 > **Before any commercial use**, the licensing position for the underlying Transforming Tasks materials must be confirmed in writing with the South Australian Department for Education.
 
@@ -70,6 +70,6 @@ This course carries **no statutory accreditation** in the UAE, the wider Gulf, K
 
 ## Licence
 
-© Forge, part of Edu Forge. All rights reserved. Not licensed for redistribution, resale or re-teaching without a written agreement.
+© Sanaa PD (formerly Forge). All rights reserved. Not licensed for redistribution, resale or re-teaching without a written agreement.
 
-Robert Wanyoike · Forge · Dubai
+Robert Wanyoike · Sanaa PD · Dubai
