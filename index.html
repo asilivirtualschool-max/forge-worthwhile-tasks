@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tasks Worth Setting</title>
-<meta name="description" content="A seven-module professional development course on designing tasks worth setting — safely, with AI in the room. Self-paced, or delivered live to your staff at AED 200 per teacher per hour.">
+<meta name="description" content="A seven-module professional development course on designing tasks worth setting — safely, with AI in the room. Self-paced, or live online: AED 200 an hour for one teacher, or AED 8,400 for a school group.">
 <meta property="og:title" content="Tasks Worth Setting — Sanaa">
-<meta property="og:description" content="Seven modules on intellectual demand, access and safeguarding. Self-paced, or live for your staff at AED 200 per teacher per hour.">
+<meta property="og:description" content="Seven modules on intellectual demand, access and safeguarding. Self-paced, or live online for individual teachers and for schools.">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -494,18 +494,17 @@ footer p{max-width:var(--measure)}
       <div class="way feature">
         <p class="tag">Option two</p>
         <h3>Virtual training</h3>
-        <p class="small" style="margin-bottom:16px">Live online delivery to your staff, in one-hour sessions, with the building done together.</p>
+        <p class="small" style="margin-bottom:16px">Live online sessions, with the building done together. One route for individual teachers, one for schools.</p>
         <ul>
           <li><span class="tick">✓</span><span>Everything in the self-paced course, delivered live</span></li>
           <li><span class="tick">✓</span><span>Your own schemes of work used as the material</span></li>
           <li><span class="tick">✓</span><span>Tasks built in the session and taught the next day</span></li>
-          <li><span class="tick">✓</span><span>A cohort-level written summary to leadership — never individual</span></li>
-          <li><span class="tick">✓</span><span>Billed by the hour, per teacher — you only pay for who attends</span></li>
+          <li><span class="tick">✓</span><span>A 90-minute follow-up clinic after 30 days</span></li>
         </ul>
         <div class="foot">
-          <p class="price">AED 200<small style="display:inline;font-size:.42em;font-family:var(--mono);color:var(--ink-3)"> / teacher / hour</small></p>
-          <p class="pricenote">One-hour sessions. Four-hour minimum, so AED 800 per teacher at the floor.</p>
-          <a class="btn" href="#pricing">Work out the cost</a>
+          <p class="price" style="font-size:24px">Individual or School</p>
+          <p class="pricenote">Individual: AED 200 an hour. School: AED 8,400 for a group.</p>
+          <a class="btn" href="#pricing">Compare the two routes</a>
         </div>
       </div>
     </div>
@@ -517,52 +516,51 @@ footer p{max-width:var(--measure)}
   <div class="wrap">
     <div class="sechead">
       <p class="eyebrow q">Virtual training</p>
-      <h2>What it costs</h2>
-      <p class="lede">Live training is AED 200 per teacher for each one-hour session. The minimum booking is four hours. Move the sliders to price your own cohort.</p>
+      <h2>Two routes, two prices</h2>
+      <p class="lede">Choose Individual if you are booking for yourself. Choose School if you are booking for a group of staff.</p>
     </div>
-
-    <div class="calc">
-      <div class="calc-grid">
-        <div class="calc-in">
-          <div class="field">
-            <label for="sessions">Sessions — one hour each</label>
-            <div class="rangerow"><span class="v" id="sessOut">4</span><span class="u" id="hoursOut">4 hours in total</span></div>
-            <input type="range" id="sessions" min="4" max="20" step="1" value="4">
-            <p class="hint">Four sessions is the minimum booking. Most schools run two a week across a half term, or pair them into two-hour blocks after school.</p>
-          </div>
-          <div class="field">
-            <label for="people">Teachers taking part</label>
-            <div class="rangerow"><span class="v" id="pplOut">12</span><span class="u">teachers</span></div>
-            <input type="range" id="people" min="1" max="60" step="1" value="12">
-            <p class="hint">Billing is per teacher, so this moves the total. Only the teachers who attend are charged.</p>
-          </div>
-          <div class="field">
-            <label for="clinic">Add the 90-minute follow-up clinic at day 30</label>
-            <div class="radio-row">
-              <label class="radio-chip"><input type="radio" name="clinic" value="1" checked><span>Include it</span></label>
-              <label class="radio-chip"><input type="radio" name="clinic" value="0"><span>Not for now</span></label>
-            </div>
-            <p class="hint">Included at no extra charge. It is where someone who is not you looks at a task you actually built and says what is wrong with it.</p>
-          </div>
+    <div class="ways">
+      <div class="way" id="individual">
+        <p class="tag">Route one</p>
+        <h3>Individual</h3>
+        <p class="small">For one teacher</p>
+        <p class="price">AED 200<small style="display:inline;font-size:.42em;font-family:var(--mono);color:var(--ink-3)"> / hour</small></p>
+        <p class="pricenote">One-hour live sessions, four hours minimum.</p>
+        <ul>
+          <li><span class="tick">✓</span><span>Work on tasks for your own classes</span></li>
+          <li><span class="tick">✓</span><span>The self-paced course while you train</span></li>
+          <li><span class="tick">✓</span><span>A 90-minute follow-up clinic after 30 days, at no extra charge</span></li>
+        </ul>
+        <div class="foot">
+          <label for="sessions">How many hours?</label>
+          <div class="rangerow"><span class="v" id="sessOut">4</span><span class="u">hours</span></div>
+          <input type="range" id="sessions" min="4" max="20" step="1" value="4">
+          <div class="perhead" style="margin-bottom:18px">Your total: <b id="totalOut">AED 800</b></div>
+          <a class="btn" href="#book" data-kind="Individual live training">Request Individual dates</a>
         </div>
-        <div class="calc-out">
-          <p class="total"><small>Total for the group</small><span id="totalOut">AED 9,600</span></p>
-          <div class="breakdown">
-            <div class="brow"><span class="lbl">Rate</span><span class="val" id="bSess">AED 200 / teacher / hour</span></div>
-            <div class="brow"><span class="lbl">Contact hours</span><span class="val" id="bHours">4</span></div>
-            <div class="brow"><span class="lbl">Teachers</span><span class="val" id="bPeople">12</span></div>
-            <div class="brow"><span class="lbl">Day-30 clinic</span><span class="val" id="bClinic">Included</span></div>
-            <div class="brow hi"><span class="lbl">Total</span><span class="val" id="bTotal">AED 9,600</span></div>
-          </div>
-          <div class="perhead">That is <b id="perHead">AED 800</b> per teacher for <span id="perHours">4</span> hours of live training.</div>
-          <a class="btn" href="#book" style="margin-top:20px;width:100%;justify-content:center">Request these dates</a>
+      </div>
+      <div class="way feature" id="school">
+        <p class="tag">Route two</p>
+        <h3>School</h3>
+        <p class="small">For six teachers and one senior leader</p>
+        <p class="price">AED 8,400<small style="display:inline;font-size:.42em;font-family:var(--mono);color:var(--ink-3)"> / group</small></p>
+        <p class="pricenote">Extra teachers AED 1,200 each, up to 18 teachers.</p>
+        <ul>
+          <li><span class="tick">✓</span><span>AI Task Design: School, six live sessions of two hours</span></li>
+          <li><span class="tick">✓</span><span>Any two weeks you choose</span></li>
+          <li><span class="tick">✓</span><span>One resource per teacher, built and taught to a class</span></li>
+          <li><span class="tick">✓</span><span>A 90-minute follow-up clinic after 30 days</span></li>
+          <li><span class="tick">✓</span><span>A written summary for leaders, never about individual teachers</span></li>
+        </ul>
+        <div class="foot">
+          <a class="btn" href="https://asilivirtualschool-max.github.io/sanaa/#schools">Choose dates and book</a>
+          <p class="pricenote" style="margin:14px 0 0">Need an invoice or more than six teachers? <a href="#book" data-kind="School live training">Send an enquiry</a></p>
         </div>
       </div>
     </div>
-
     <div class="callout c-note">
-      <span class="ct">What the fee includes, and what it does not</span>
-      <p><strong>Included:</strong> live delivery of every session, the self-paced course for everyone taking part for the duration of the programme, the day-30 clinic, and a cohort-level written summary to leadership. <strong>Not included:</strong> travel for on-site delivery, which is quoted separately, and any platform — the course runs on whatever your school has already approved, including nothing.</p>
+      <span class="ct">Not included</span>
+      <p>Prices exclude tax. Travel for on-site delivery is quoted separately. No platform is included or needed: the training uses what your school has already approved.</p>
     </div>
   </div>
 </section>
@@ -718,8 +716,8 @@ footer p{max-width:var(--measure)}
           <input type="text" id="f_name" name="name" autocomplete="name" required>
         </div>
         <div class="field">
-          <label for="f_school">School or organisation</label>
-          <input type="text" id="f_school" name="school" autocomplete="organization" required>
+          <label for="f_school">School or organisation <span class="small">(optional for individuals)</span></label>
+          <input type="text" id="f_school" name="school" autocomplete="organization">
         </div>
         <div class="field">
           <label for="f_email">Your email</label>
@@ -732,7 +730,8 @@ footer p{max-width:var(--measure)}
         <div class="field full">
           <label>What are you asking about?</label>
           <div class="radio-row">
-            <label class="radio-chip"><input type="radio" name="kind" value="Virtual training" checked><span>Virtual training</span></label>
+            <label class="radio-chip"><input type="radio" name="kind" value="Individual live training" checked><span>Individual live training</span></label>
+            <label class="radio-chip"><input type="radio" name="kind" value="School live training"><span>School live training</span></label>
             <label class="radio-chip"><input type="radio" name="kind" value="Self-paced seats"><span>Self-paced seats</span></label>
             <label class="radio-chip"><input type="radio" name="kind" value="School-wide licence"><span>School-wide licence</span></label>
             <label class="radio-chip"><input type="radio" name="kind" value="Something else"><span>Something else</span></label>
@@ -740,10 +739,10 @@ footer p{max-width:var(--measure)}
         </div>
         <div class="field">
           <label for="f_people">How many teachers</label>
-          <input type="number" id="f_people" name="people" min="1" max="500" value="12">
+          <input type="number" id="f_people" name="people" min="1" max="500" value="1">
         </div>
         <div class="field">
-          <label for="f_sessions">Hours, if virtual <span class="small">(one-hour sessions, minimum 4)</span></label>
+          <label for="f_sessions">Hours, for Individual <span class="small">(minimum 4)</span></label>
           <input type="number" id="f_sessions" name="sessions" min="4" max="40" value="4">
         </div>
         <div class="field full">
@@ -791,8 +790,11 @@ footer p{max-width:var(--measure)}
 var CONTACT_EMAIL = "asilivirtualschool@gmail.com";
 /* ───────────────────────────────────────────────────────────── */
 
-var RATE = 200;            // AED per teacher, per one-hour session
-var HOURS_PER_SESSION = 1;
+var RATE = 200;            // Individual: AED per one-hour session
+var SCHOOL_PRICE = 8400;   // School: AED for up to SCHOOL_TEACHERS teachers and one senior leader
+var SCHOOL_TEACHERS = 6;
+var SCHOOL_EXTRA = 1200;   // AED for each extra teacher
+var SCHOOL_MAX = 18;
 var MIN_SESSIONS = 4;      // the four-hour minimum
 
 var $ = function(id){ return document.getElementById(id); };
@@ -815,38 +817,26 @@ pm.href = "mailto:" + CONTACT_EMAIL;
 
 /* ---------- pricing calculator ---------- */
 function money(n){ return "AED " + n.toLocaleString("en-AE"); }
-function clinicOn(){
-  var el = document.querySelector('input[name="clinic"]:checked');
-  return !el || el.value === "1";
-}
-function price(){
-  var sessions = Math.max(MIN_SESSIONS, parseInt($("sessions").value, 10) || MIN_SESSIONS);
-  var people   = Math.max(1, parseInt($("people").value, 10) || 1);
-  var hours    = sessions * HOURS_PER_SESSION;
-  var total    = sessions * people * RATE;
-  return { sessions: sessions, people: people, hours: hours, total: total, clinic: clinicOn() };
-}
+function hours(v){ return Math.max(MIN_SESSIONS, parseInt(v, 10) || MIN_SESSIONS); }
 function renderPrice(){
-  var p = price();
-  $("sessOut").textContent  = p.sessions;
-  $("hoursOut").textContent = p.hours + " hours in total";
-  $("pplOut").textContent   = p.people;
-  $("totalOut").textContent = money(p.total);
-  $("bSess").textContent    = money(RATE) + " / teacher / hour";
-  $("bPeople").textContent  = p.people;
-  $("bHours").textContent   = p.hours;
-  $("bClinic").textContent  = p.clinic ? "Included" : "Not included";
-  $("bTotal").textContent   = money(p.total);
-  $("perHead").textContent  = money(p.hours * RATE);
-  $("perHours").textContent = p.hours;
-  // keep the booking form in step with the calculator
-  if(!$("f_sessions").dataset.touched) $("f_sessions").value = p.sessions;
-  if(!$("f_people").dataset.touched)   $("f_people").value   = p.people;
+  var h = hours($("sessions").value);
+  $("sessOut").textContent  = h;
+  $("totalOut").textContent = money(h * RATE);
+  if(!$("f_sessions").dataset.touched) $("f_sessions").value = h;
 }
-["sessions","people"].forEach(function(id){ $(id).addEventListener("input", renderPrice); });
-document.querySelectorAll('input[name="clinic"]').forEach(function(r){ r.addEventListener("change", renderPrice); });
+function setPeople(){
+  if(!$("f_people").dataset.touched) $("f_people").value = kind() === "Individual live training" ? 1 : SCHOOL_TEACHERS;
+}
+$("sessions").addEventListener("input", renderPrice);
 ["f_sessions","f_people"].forEach(function(id){
   $(id).addEventListener("input", function(){ this.dataset.touched = "1"; });
+});
+document.querySelectorAll('input[name="kind"]').forEach(function(r){ r.addEventListener("change", setPeople); });
+document.querySelectorAll("a[data-kind]").forEach(function(a){
+  a.addEventListener("click", function(){
+    document.querySelectorAll('input[name="kind"]').forEach(function(r){ if(r.value === a.dataset.kind) r.checked = true; });
+    setPeople();
+  });
 });
 renderPrice();
 
@@ -858,9 +848,7 @@ function kind(){
 }
 function buildEnquiry(){
   var k = kind();
-  var sessions = Math.max(MIN_SESSIONS, parseInt(val("f_sessions"), 10) || MIN_SESSIONS);
   var people   = Math.max(1, parseInt(val("f_people"), 10) || 1);
-  var isVirtual = (k === "Virtual training");
   var lines = [];
   lines.push("Enquiry: " + k + " — Tasks Worth Setting");
   lines.push("");
@@ -868,14 +856,17 @@ function buildEnquiry(){
   lines.push("School:      " + (val("f_school") || "—"));
   lines.push("Email:       " + (val("f_email") || "—"));
   if(val("f_phone")) lines.push("Phone:       " + val("f_phone"));
-  lines.push("Teachers:    " + people);
-  if(isVirtual){
-    var hours = sessions * HOURS_PER_SESSION;
-    var total = sessions * people * RATE;
-    lines.push("Hours:       " + hours + " × one-hour sessions");
-    lines.push("Indicative:  " + hours + " hours × " + people + " teachers × " + money(RATE) +
-               " = " + money(total) + " (" + money(hours * RATE) + " per teacher)");
-    lines.push("Clinic:      " + (clinicOn() ? "Include the day-30 clinic" : "Without the day-30 clinic"));
+  if(k === "Individual live training"){
+    var h = hours(val("f_sessions"));
+    lines.push("Hours:       " + h + " one-hour sessions");
+    lines.push("Indicative:  " + h + " × " + money(RATE) + " = " + money(h * RATE));
+    if(people > 1) lines.push("Teachers:    " + people + " (please advise on the School route)");
+  } else {
+    lines.push("Teachers:    " + people);
+    if(k === "School live training"){
+      if(people > SCHOOL_MAX) lines.push("Indicative:  more than " + SCHOOL_MAX + " teachers, please quote");
+      else lines.push("Indicative:  " + money(SCHOOL_PRICE + Math.max(0, people - SCHOOL_TEACHERS) * SCHOOL_EXTRA));
+    }
   }
   if(val("f_when")) { lines.push("Timing:      " + val("f_when")); }
   if(val("f_notes")){
@@ -893,7 +884,7 @@ function showSent(html){
 function missing(){
   var gaps = [];
   if(!val("f_name"))   gaps.push("your name");
-  if(!val("f_school")) gaps.push("your school");
+  if(!val("f_school") && kind() !== "Individual live training") gaps.push("your school");
   if(!val("f_email"))  gaps.push("your email");
   return gaps;
 }

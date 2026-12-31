@@ -22,17 +22,18 @@ No build step, no dependencies, no framework. Open `index.html` in a browser and
 | | |
 | --- | --- |
 | **Self-paced** | Priced on enquiry, per seat or as a school-wide licence. |
-| **Virtual training** | **AED 200 per teacher, per one-hour session.** Four-hour minimum, so AED 800 per teacher at the floor. Includes the 90-minute Integration Clinic at day 30. |
+| **Virtual: Individual** | **AED 200 an hour for one teacher.** Four-hour minimum. Includes the 90-minute follow-up clinic at day 30. |
+| **Virtual: School** | **AED 8,400 for six teachers and one senior leader** (AI Task Design: School). Extra teachers AED 1,200 each, up to 18. |
 
 The rate and the minimum live in one place — the `CONFIG` block at the top of the script in `index.html`:
 
 ```js
-var RATE = 200;            // AED per teacher, per one-hour session
-var HOURS_PER_SESSION = 1;
+var RATE = 200;            // Individual: AED per one-hour session
+var SCHOOL_PRICE = 8400;   // School: AED per group
 var MIN_SESSIONS = 4;      // the four-hour minimum
 ```
 
-Change those three values and the calculator, the breakdown and the enquiry email all follow.
+These values drive the hours slider and the enquiry email. If a price changes, also update the two price cards in the `#pricing` section.
 
 ## Before you publish
 
